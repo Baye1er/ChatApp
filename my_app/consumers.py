@@ -17,7 +17,7 @@ class ChatConsumer(AsyncWebsocketConsumer):
 
         await self.accept()
 
-    async def disconnect(self, channel_layer):# adding 'channel_layer'
+    async def disconnect(self, channel_layer): # adding 'channel_layer'
         await self.channel_layer.group_discard(
             self.space_group_name,
             self.channel_name
