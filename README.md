@@ -49,11 +49,15 @@ source venv/bin/activate`     # Windows: venv\Scripts\activate
 
 Visit http://127.0.0.1:8000 in your browser.
 
-🧩 API Endpoints
+## API Endpoints
+
 Method	Endpoint	Description
 GET	/api/profiles/	List all profiles
 POST	/api/create_profile/	Create a new profile
-📁 Project Structure
+
+## Project Structure
+
+```
 ChatApp/
  ├── api/                # API app with endpoints
  ├── my_app/             # Core app with models, views, templates
@@ -62,6 +66,7 @@ ChatApp/
  ├── Dockerfile          # Docker config
  ├── manage.py           # Django project entrypoint
  └── requirements.txt    # Python dependencies
+ ```
 
 ## How It Works
 
